@@ -1,0 +1,9 @@
+version: 3.0.2
+apkFileName: castle-of-shadows-1-4-en-android.apk
+doNotCompress:
+- arsc
+- gif
+- jpg
+- mid
+- mp3
+- png
